@@ -9,7 +9,27 @@
 	"compatibility_date": "2025-09-27",
 	"observability": {
 		"enabled": true
-	}
+	},
+	"d1_databases": [
+		{
+			"binding": "feedback_db",
+			"database_name": "feedback_db",
+			"database_id": "d227dc2a-a39d-4271-8b6d-ea3a04f8ccf0"
+		}
+	],
+	"ai": {
+		"binding": "AI"
+	},
+	  // Add this to your wrangler.jsonc
+  "kv_namespaces": [
+    {
+      "binding": "INSIGHTS",
+      "id": "1a138d7189a048c4a4cee4833810862f",
+      
+      // Optional: preview_id used when running `wrangler dev` for local dev
+      "preview_id": "<ID_OF_PREVIEW_KV_NAMESPACE_FOR_LOCAL_DEVELOPMENT>"
+    }
+  ]
 	/**
 	 * Smart Placement
 	 * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement

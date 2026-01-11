@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS feedback (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  message TEXT NOT NULL,
+  source TEXT NOT NULL,
+  summary TEXT,
+  sentiment TEXT,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
